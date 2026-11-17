@@ -1,0 +1,35 @@
+{
+    "schema": 1,
+    "parameters": {
+        "framework": {
+            "name": "Ender SQLite Messenger",
+            "locale": "fr",
+            "locales": [
+                "fr",
+                "en"
+            ]
+        }
+    },
+    "modules": [],
+    "services": {
+        "App\\Service\\Demonstration": {
+            "class": "App\\Service\\Demonstration",
+            "arguments": [
+                "%project_dir%"
+            ]
+        },
+        "App\\Command\\DemoCommand": {
+            "class": "App\\Command\\DemoCommand",
+            "arguments": [
+                {
+                    "service": "App\\Service\\Demonstration"
+                }
+            ]
+        }
+    },
+    "commands": [
+        "App\\Command\\DemoCommand"
+    ],
+    "routes": [],
+    "environments": []
+}
