@@ -1,0 +1,413 @@
+{
+  "_readme": [
+    "This file locks the dependencies of your project to a known state",
+    "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+    "This file is @generated automatically"
+  ],
+  "content-hash": "fff467a88ce0ba6947ad96e754223fc7",
+  "packages": [
+    {
+      "name": "ender/application",
+      "version": "0.1.0",
+      "dist": {
+        "type": "path",
+        "url": "../Php-Ender-Application",
+        "reference": "12978e9d9fbfc9a0e00f75ea9e61acdb6f2a38b7"
+      },
+      "require": {
+        "ender/console": "^0.1",
+        "ender/dependency-injection": "^0.1",
+        "ender/dotenv": "^0.1",
+        "ender/runtime": "^0.1",
+        "php": "^8.4"
+      },
+      "require-dev": {
+        "ender/webapp": "^0.1",
+        "phpunit/phpunit": "^13.4"
+      },
+      "suggest": {
+        "ender/http-kernel": "Required for API applications and RouteLoader",
+        "ender/webapp": "Required for WebKernel",
+        "ext-yaml": "Optional YAML application configuration"
+      },
+      "type": "library",
+      "autoload": {
+        "psr-4": {
+          "GalacticShrine\\Ender\\Application\\": "src/"
+        }
+      },
+      "scripts": {
+        "test": [
+          "@php vendor/bin/phpunit --configuration phpunit.xml"
+        ]
+      },
+      "license": [
+        "BSD-3-Clause"
+      ],
+      "description": "Explicit PHP-first application bootstrap, optional YAML, console and web integration.",
+      "transport-options": {
+        "symlink": true,
+        "relative": true
+      }
+    },
+    {
+      "name": "ender/console",
+      "version": "0.1.0",
+      "dist": {
+        "type": "path",
+        "url": "../Php-Ender-Console",
+        "reference": "0b3c6b6edc23cda05cbac65a1c920375a5f09fd1"
+      },
+      "require": {
+        "galactic-shrine/translation-contracts": "^0.1",
+        "php": "^8.4"
+      },
+      "type": "library",
+      "autoload": {
+        "psr-4": {
+          "GalacticShrine\\Ender\\Console\\": ""
+        }
+      },
+      "license": [
+        "BSD-3-Clause"
+      ],
+      "authors": [
+        {
+          "name": "Damien James Ramon",
+          "email": "kizuna@galactic-shrine.com"
+        }
+      ],
+      "description": "Standalone console command dispatcher.",
+      "transport-options": {
+        "symlink": true,
+        "relative": true
+      }
+    },
+    {
+      "name": "ender/dependency-injection",
+      "version": "0.1.0",
+      "dist": {
+        "type": "path",
+        "url": "../Php-Ender-DependencyInjection",
+        "reference": "a9b950d13d58f3f1155720c2a406dd7aefb4d669"
+      },
+      "require": {
+        "php": "^8.4"
+      },
+      "type": "library",
+      "autoload": {
+        "psr-4": {
+          "GalacticShrine\\Ender\\DependencyInjection\\": ""
+        }
+      },
+      "license": [
+        "BSD-3-Clause"
+      ],
+      "authors": [
+        {
+          "name": "Damien James Ramon",
+          "email": "kizuna@galactic-shrine.com"
+        }
+      ],
+      "description": "Standalone lazy dependency injection container.",
+      "transport-options": {
+        "symlink": true,
+        "relative": true
+      }
+    },
+    {
+      "name": "ender/dotenv",
+      "version": "0.1.0",
+      "dist": {
+        "type": "path",
+        "url": "../Php-Ender-DotEnv",
+        "reference": "d9609222dc403a4909879024259deebb2c76eb41"
+      },
+      "require": {
+        "php": "^8.4"
+      },
+      "type": "library",
+      "autoload": {
+        "psr-4": {
+          "GalacticShrine\\Ender\\DotEnv\\": ""
+        }
+      },
+      "license": [
+        "BSD-3-Clause"
+      ],
+      "authors": [
+        {
+          "name": "Damien James Ramon",
+          "email": "kizuna@galactic-shrine.com"
+        }
+      ],
+      "description": "Symfony-style standalone environment file loader (no Symfony dependency).",
+      "transport-options": {
+        "symlink": true,
+        "relative": true
+      }
+    },
+    {
+      "name": "ender/identity-contracts",
+      "version": "0.1.0",
+      "dist": {
+        "type": "path",
+        "url": "../Php-Ender-IdentityContracts",
+        "reference": "33fd5c43dcb9b0921869c32b2dcccc245f1d8bd3"
+      },
+      "require": {
+        "php": "^8.4"
+      },
+      "type": "library",
+      "autoload": {
+        "psr-4": {
+          "GalacticShrine\\Ender\\Contracts\\Identity\\": ""
+        }
+      },
+      "license": [
+        "BSD-3-Clause"
+      ],
+      "authors": [
+        {
+          "name": "Damien James Ramon",
+          "email": "kizuna@galactic-shrine.com"
+        }
+      ],
+      "description": "Contracts for pluggable identifiers.",
+      "transport-options": {
+        "symlink": true,
+        "relative": true
+      }
+    },
+    {
+      "name": "ender/identity-gsid",
+      "version": "0.1.0",
+      "dist": {
+        "type": "path",
+        "url": "../Php-Ender-GsId",
+        "reference": "97409058801b3504980aef24e6a537796f65db8e"
+      },
+      "require": {
+        "ender/identity-contracts": "^0.1",
+        "galactic-shrine/gsid": "^2.0",
+        "php": "^8.4"
+      },
+      "type": "library",
+      "autoload": {
+        "psr-4": {
+          "GalacticShrine\\Ender\\Bridge\\GsId\\": ""
+        }
+      },
+      "license": [
+        "BSD-3-Clause"
+      ],
+      "authors": [
+        {
+          "name": "Damien James Ramon",
+          "email": "kizuna@galactic-shrine.com"
+        }
+      ],
+      "description": "Default GsId identifier adapter for Ender. Optionally replaceable.",
+      "transport-options": {
+        "symlink": true,
+        "relative": true
+      }
+    },
+    {
+      "name": "ender/messenger",
+      "version": "0.1.0",
+      "dist": {
+        "type": "path",
+        "url": "../Php-Ender-Messenger",
+        "reference": "f203c6faf8abda76e9e39fbdb376b489cf238e03"
+      },
+      "require": {
+        "ender/identity-contracts": "^0.1",
+        "php": "^8.4"
+      },
+      "type": "library",
+      "autoload": {
+        "psr-4": {
+          "GalacticShrine\\Ender\\Messenger\\": ""
+        }
+      },
+      "license": [
+        "BSD-3-Clause"
+      ],
+      "authors": [
+        {
+          "name": "Damien James Ramon",
+          "email": "kizuna@galactic-shrine.com"
+        }
+      ],
+      "description": "Message envelopes, in-process bus and transport contract.",
+      "transport-options": {
+        "symlink": true,
+        "relative": true
+      }
+    },
+    {
+      "name": "ender/messenger-sqlite",
+      "version": "0.1.0",
+      "dist": {
+        "type": "path",
+        "url": "../Php-Ender-SQLiteMessenger",
+        "reference": "2d3f9c40471e8555a708b526034eb5f73da088f1"
+      },
+      "require": {
+        "ender/identity-contracts": "^0.1",
+        "ender/messenger": "^0.1",
+        "ext-pdo_sqlite": "*",
+        "php": "^8.4"
+      },
+      "type": "library",
+      "autoload": {
+        "psr-4": {
+          "GalacticShrine\\Ender\\Bridge\\SQLiteMessenger\\": ""
+        }
+      },
+      "license": [
+        "BSD-3-Clause"
+      ],
+      "authors": [
+        {
+          "name": "Damien James Ramon",
+          "email": "kizuna@galactic-shrine.com"
+        }
+      ],
+      "description": "Opt-in SQLite durable transport for Ender Messenger (single-host).",
+      "transport-options": {
+        "symlink": true,
+        "relative": true
+      }
+    },
+    {
+      "name": "ender/runtime",
+      "version": "0.1.0",
+      "dist": {
+        "type": "path",
+        "url": "../Php-Ender-Runtime",
+        "reference": "2b669037c051a9e78819887a7640d5692f536145"
+      },
+      "require": {
+        "ender/dependency-injection": "^0.1",
+        "ender/dotenv": "^0.1",
+        "php": "^8.4"
+      },
+      "type": "library",
+      "autoload": {
+        "psr-4": {
+          "GalacticShrine\\Ender\\Runtime\\": ""
+        }
+      },
+      "license": [
+        "BSD-3-Clause"
+      ],
+      "authors": [
+        {
+          "name": "Damien James Ramon",
+          "email": "kizuna@galactic-shrine.com"
+        }
+      ],
+      "description": "Minimal runtime bootstrap and environment initialisation.",
+      "transport-options": {
+        "symlink": true,
+        "relative": true
+      }
+    },
+    {
+      "name": "galactic-shrine/gsid",
+      "version": "v2.0.1",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Galactic-Shrine/Php-GalacticShrine.GsId.git",
+        "reference": "56325243c74d4efd6e695ca3f76fd27e4fb70963"
+      },
+      "dist": {
+        "type": "zip",
+        "url": "https://api.github.com/repos/Galactic-Shrine/Php-GalacticShrine.GsId/zipball/56325243c74d4efd6e695ca3f76fd27e4fb70963",
+        "reference": "56325243c74d4efd6e695ca3f76fd27e4fb70963",
+        "shasum": ""
+      },
+      "require": {
+        "php": ">=8.1"
+      },
+      "require-dev": {
+        "doctrine/dbal": "^3.6 || ^4.4",
+        "phpunit/phpunit": "^10.5 || ^11.5 || ^12.5"
+      },
+      "suggest": {
+        "doctrine/dbal": "Required to use the optional GsId Doctrine DBAL type.",
+        "symfony/config": "Required to use the optional GsId Symfony configuration tree.",
+        "symfony/dependency-injection": "Required to use the optional GsId Symfony extension.",
+        "symfony/framework-bundle": "Required to use the optional GsId Symfony bundle integration.",
+        "symfony/http-kernel": "Required to use the optional GsId Symfony bundle and kernel request listener."
+      },
+      "type": "library",
+      "autoload": {
+        "psr-4": {
+          "GalacticShrine\\GsId\\": "src/"
+        }
+      },
+      "notification-url": "https://packagist.org/downloads/",
+      "license": [
+        "MPL-2.0"
+      ],
+      "authors": [
+        {
+          "name": "⋞Galactic-Shrine⋟"
+        }
+      ],
+      "description": "GsId 256-bit identifier system for Galactic-Shrine projects.",
+      "support": {
+        "issues": "https://github.com/Galactic-Shrine/GsId-Php/issues",
+        "source": "https://github.com/Galactic-Shrine/GsId-Php/tree/v2.0.1"
+      },
+      "time": "2026-07-07T14:46:34+02:00"
+    },
+    {
+      "name": "galactic-shrine/translation-contracts",
+      "version": "0.1.0",
+      "dist": {
+        "type": "path",
+        "url": "../Php-Ender-TranslationContracts",
+        "reference": "0ca37d0ae820bbfe98eefdb92d215fa0b7d8f395"
+      },
+      "require": {
+        "php": "^8.4"
+      },
+      "type": "library",
+      "autoload": {
+        "psr-4": {
+          "GalacticShrine\\Translation\\Contracts\\": ""
+        }
+      },
+      "license": [
+        "BSD-3-Clause"
+      ],
+      "authors": [
+        {
+          "name": "Damien James Ramon",
+          "email": "kizuna@galactic-shrine.com"
+        }
+      ],
+      "description": "Translation contracts shared by Ender, Odyssey and standalone PHP packages.",
+      "transport-options": {
+        "symlink": true,
+        "relative": true
+      }
+    }
+  ],
+  "packages-dev": [],
+  "aliases": [],
+  "minimum-stability": "stable",
+  "stability-flags": {},
+  "prefer-stable": false,
+  "prefer-lowest": false,
+  "platform": {
+    "php": "^8.4",
+    "ext-pdo_sqlite": "*"
+  },
+  "platform-dev": {},
+  "plugin-api-version": "2.9.0"
+}

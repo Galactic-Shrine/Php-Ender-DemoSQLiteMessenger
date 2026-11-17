@@ -1,0 +1,137 @@
+{
+  "name": "ender/demo-sqlite-messenger",
+  "description": "Ender SQLite Messenger",
+  "type": "project",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4",
+    "ender/application": "^0.1",
+    "ender/identity-gsid": "^0.1",
+    "ender/messenger-sqlite": "^0.1",
+    "ext-pdo_sqlite": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "App\\Tests\\": "tests/"
+    }
+  },
+  "repositories": [
+    {
+      "type": "path",
+      "url": "../Php-Ender-GsId",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "ender/identity-gsid": "0.1.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "../Php-Ender-SQLiteMessenger",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "ender/messenger-sqlite": "0.1.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "../Php-Ender-Console",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "ender/console": "0.1.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "../Php-Ender-DependencyInjection",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "ender/dependency-injection": "0.1.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "../Php-Ender-DotEnv",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "ender/dotenv": "0.1.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "../Php-Ender-Messenger",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "ender/messenger": "0.1.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "../Php-Ender-Runtime",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "ender/runtime": "0.1.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "../Php-Ender-IdentityContracts",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "ender/identity-contracts": "0.1.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "../Php-Ender-TranslationContracts",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "galactic-shrine/translation-contracts": "0.1.0"
+        }
+      }
+    },
+    {
+      "type": "path",
+      "url": "../Php-Ender-Application",
+      "options": {
+        "symlink": true,
+        "versions": {
+          "ender/application": "0.1.0"
+        }
+      }
+    }
+  ],
+  "extra": {
+    "ender": {
+      "profile": "cli",
+      "storage": "none",
+      "configuration": "php",
+      "yaml": "optional"
+    }
+  },
+  "scripts": {
+    "test": "@php tests/smoke.php",
+    "assets": "@php bin/console assets:install"
+  }
+}
