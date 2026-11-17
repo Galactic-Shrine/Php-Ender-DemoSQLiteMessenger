@@ -23,7 +23,7 @@
   "repositories": [
     {
       "type": "path",
-      "url": "../Php-Ender-GsId",
+      "url": "../../Php-Ender-GsId",
       "options": {
         "symlink": true,
         "versions": {
@@ -33,7 +33,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-SQLiteMessenger",
+      "url": "../../Php-Ender-SQLiteMessenger",
       "options": {
         "symlink": true,
         "versions": {
@@ -43,7 +43,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Console",
+      "url": "../../Php-Ender-Console",
       "options": {
         "symlink": true,
         "versions": {
@@ -53,7 +53,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-DependencyInjection",
+      "url": "../../Php-Ender-DependencyInjection",
       "options": {
         "symlink": true,
         "versions": {
@@ -63,7 +63,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-DotEnv",
+      "url": "../../Php-Ender-DotEnv",
       "options": {
         "symlink": true,
         "versions": {
@@ -73,7 +73,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Messenger",
+      "url": "../../Php-Ender-Messenger",
       "options": {
         "symlink": true,
         "versions": {
@@ -83,7 +83,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Runtime",
+      "url": "../../Php-Ender-Runtime",
       "options": {
         "symlink": true,
         "versions": {
@@ -93,7 +93,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-IdentityContracts",
+      "url": "../../Php-Ender-IdentityContracts",
       "options": {
         "symlink": true,
         "versions": {
@@ -103,7 +103,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-TranslationContracts",
+      "url": "../../Php-Ender-TranslationContracts",
       "options": {
         "symlink": true,
         "versions": {
@@ -113,7 +113,7 @@
     },
     {
       "type": "path",
-      "url": "../Php-Ender-Application",
+      "url": "../../Php-Ender-Application",
       "options": {
         "symlink": true,
         "versions": {

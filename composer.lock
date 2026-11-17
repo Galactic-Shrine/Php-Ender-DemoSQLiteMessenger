@@ -4,14 +4,14 @@
     "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
     "This file is @generated automatically"
   ],
-  "content-hash": "fff467a88ce0ba6947ad96e754223fc7",
+  "content-hash": "5488f7ad640fbb26e4a3d663569a0865",
   "packages": [
     {
       "name": "ender/application",
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Application",
+        "url": "../../Php-Ender-Application",
         "reference": "12978e9d9fbfc9a0e00f75ea9e61acdb6f2a38b7"
       },
       "require": {
@@ -55,7 +55,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Console",
+        "url": "../../Php-Ender-Console",
         "reference": "0b3c6b6edc23cda05cbac65a1c920375a5f09fd1"
       },
       "require": {
@@ -88,7 +88,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-DependencyInjection",
+        "url": "../../Php-Ender-DependencyInjection",
         "reference": "a9b950d13d58f3f1155720c2a406dd7aefb4d669"
       },
       "require": {
@@ -120,7 +120,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-DotEnv",
+        "url": "../../Php-Ender-DotEnv",
         "reference": "d9609222dc403a4909879024259deebb2c76eb41"
       },
       "require": {
@@ -152,7 +152,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-IdentityContracts",
+        "url": "../../Php-Ender-IdentityContracts",
         "reference": "33fd5c43dcb9b0921869c32b2dcccc245f1d8bd3"
       },
       "require": {
@@ -184,7 +184,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-GsId",
+        "url": "../../Php-Ender-GsId",
         "reference": "97409058801b3504980aef24e6a537796f65db8e"
       },
       "require": {
@@ -218,7 +218,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Messenger",
+        "url": "../../Php-Ender-Messenger",
         "reference": "f203c6faf8abda76e9e39fbdb376b489cf238e03"
       },
       "require": {
@@ -251,7 +251,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-SQLiteMessenger",
+        "url": "../../Php-Ender-SQLiteMessenger",
         "reference": "2d3f9c40471e8555a708b526034eb5f73da088f1"
       },
       "require": {
@@ -286,7 +286,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-Runtime",
+        "url": "../../Php-Ender-Runtime",
         "reference": "2b669037c051a9e78819887a7640d5692f536145"
       },
       "require": {
@@ -370,7 +370,7 @@
       "version": "0.1.0",
       "dist": {
         "type": "path",
-        "url": "../Php-Ender-TranslationContracts",
+        "url": "../../Php-Ender-TranslationContracts",
         "reference": "0ca37d0ae820bbfe98eefdb92d215fa0b7d8f395"
       },
       "require": {
