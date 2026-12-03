@@ -12,7 +12,7 @@
       "dist": {
         "type": "path",
         "url": "../../Php-Ender-Application",
-        "reference": "f29cfeb5ac1d37f712de6025e42a488c35b61324"
+        "reference": "e633ff1df8d77fbaa4f7b0d0b53a80dd22952041"
       },
       "require": {
         "ender/console": "^0.1",
@@ -29,6 +29,7 @@
       "suggest": {
         "ender/devtool": "Development-only HTTP toolbar and profiler",
         "ender/doctrine-dbal": "Required for SQLite/MySQL configuration storage",
+        "ender/framework-bundle": "AbstractController helpers, automatically scoped by RouteLoader",
         "ender/http-kernel": "Required for API applications and RouteLoader",
         "ender/recipes": "Declarative package configuration recipes",
         "ender/webapp": "Required for WebKernel",
